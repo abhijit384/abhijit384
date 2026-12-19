@@ -1,96 +1,77 @@
-<h1 align="center">Hi 👋, I'm Abhijit Bhattacharjya</h1>
+# Hi, I’m Abhijit Bhattacharjya
 
-<h3 align="center">B.Tech CSE Student | Aspiring Software Engineer | AI & Generative AI Enthusiast</h3>
+**B.Tech CSE ’28 | Python • GenAI/RAG • Machine Learning • Data Analytics**
 
----
+I am a third-year Computer Science and Engineering student at Narula Institute of Technology, graduating in 2028. I build practical AI and data products using Python, FastAPI, React, LangChain, ChromaDB, TensorFlow, and SQL.
 
-## 👨‍💻 About Me
+## Featured Projects
 
-- 🎓 B.Tech in Computer Science & Engineering
-- 💡 Interested in Software Engineering, Artificial Intelligence, and Generative AI
-- 🌱 Currently learning Backend Development, Machine Learning, and System Design
-- 🚀 Building AI-powered applications using Python and LLMs
-- 📫 Reach me at **abhijitbhattacharjya384@gmail.com**
+### [ProductIQ](https://github.com/abhijit384/ProductIQ)
+Full-stack AI platform that cleans, validates, deduplicates, and enriches product catalogs of up to 100,000+ rows.
 
----
+- Schema detection and specification normalisation
+- Fuzzy deduplication and multi-source conflict resolution
+- 0–100 product-quality scoring
+- Gemini-assisted enrichment
+- Real-time progress streaming and CSV/XLSX export
+- FastAPI backend, React frontend, SQLAlchemy, and automated tests
 
-## 🛠️ Tech Stack
+**Tech:** Python, FastAPI, React, SQLAlchemy, RapidFuzz, Gemini AI, pytest
 
-### Programming Languages
-- Python
-- Java
-- C++
-- HTML
-- CSS
-- JavaScript
-- SQL
+### [CurrencyAI](https://github.com/abhijit384/CurrencyAI)
+Mobile currency-assistance application designed for blind and visually impaired users, with a separate web experience and API service.
 
-### AI & Data
-- Generative AI
-- LangChain
-- ChromaDB
-- Prompt Engineering
-- Streamlit
+- Supports Indian banknote denominations ₹10, ₹20, ₹50, ₹100, ₹200, and ₹500
+- Flutter Android/iOS application
+- Next.js web experience
+- Separate API backend and machine-learning tooling
 
-### Core CS
-- Data Structures & Algorithms
-- Object-Oriented Programming
-- DBMS
-- Operating Systems
-- Computer Networks
+**Tech:** Flutter, Next.js, TypeScript, API development, Machine Learning
 
-### Tools
-- Git
-- GitHub
-- VS Code
+### [CareCue](https://github.com/abhijit384/CareCue)
+Privacy-first healthcare document intelligence platform that organises medical records, explains clinical information, and prepares patient-centred doctor-visit briefs.
 
----
+- Client-side masking of identifying information before cloud processing
+- Amazon Bedrock analysis with independent Gemini verification
+- Evidence-linked findings with source quotations
+- AWS serverless architecture using Lambda, API Gateway, S3, and DynamoDB
 
-## 🚀 Projects
+**Tech:** React, TypeScript, Python, AWS, Amazon Bedrock, Gemini AI, FastAPI
 
-### 🤖 AI Knowledge Assistant
+### [AI Knowledge Assistant](https://github.com/abhijit384/AI-Knowledge-Assistant)
+Retrieval-Augmented Generation application for answering questions from documents and website content.
 
-A Retrieval-Augmented Generation (RAG) application that answers questions from uploaded documents.
+- PDF, DOCX, and TXT support
+- Website-content ingestion
+- Semantic search over embedded document chunks
+- Interactive chat interface with retrieved sources
 
-**Tech Stack**
+**Tech:** Python, Streamlit, LangChain, Mistral AI, ChromaDB, Sentence Transformers
 
-Python • Streamlit • LangChain • Mistral AI • ChromaDB
+## Technical Skills
 
-**Features**
+**Languages:** Python, Java, C, C++, JavaScript, TypeScript, SQL  
+**AI/ML:** Machine Learning, Generative AI, RAG, LangChain, ChromaDB, TensorFlow, Keras, Scikit-learn, OpenCV, Hugging Face  
+**Backend and Data:** FastAPI, REST APIs, SQLAlchemy, SQLite, Pandas, Power BI  
+**Frontend and Mobile:** React, Next.js, Flutter, HTML, CSS, Streamlit  
+**Cloud and Tools:** AWS, Git, GitHub, VS Code, pytest
 
-- PDF, DOCX & TXT support
-- Website content ingestion
-- Semantic Search
-- Interactive Chat Interface
+## Experience Highlights
 
----
+- **Data Analytics Intern — Techno Exponent (Euphoria GenX):** cleaned 4 sales datasets covering 1.29 lakh orders, modelled them as a Power BI star schema using DAX, and built 4 interactive dashboards covering ₹9.44 crore in sales.
+- **Data Analytics Intern — Edunet Foundation**
+- **Python Full Stack Development Intern — EduSkills Academy**
+- **Semi-Finalist — Build With Bharat 2.0**, a national-level hackathon
 
-## 📜 Certifications
+## Current Focus
 
-- Generative AI Training
-- Data Analytics with Python
-- Deloitte Technology Virtual Experience (Forage)
-- Google Developer Groups (GDG) App Development Workshop
+- Data Structures and Algorithms
+- Machine-learning and GenAI fundamentals
+- Backend engineering and system-design basics
+- Building reliable, tested AI products
 
----
+## Connect
 
-## 🎯 Current Focus
-
-- Software Engineering
-- Artificial Intelligence
-- Backend Development
-- Open Source
-- Problem Solving
-
----
-
-## 🌐 Connect with Me
-
-GitHub: https://github.com/abhijit384
-
-LinkedIn: https://www.linkedin.com/in/abhijit-bhattacharjya
-
-
----
-
-⭐ Thanks for visiting my profile!
+- LinkedIn: https://www.linkedin.com/in/abhijit-bhattacharjya
+- GitHub: https://github.com/abhijit384
+- Email: abhijitbhattacharjya384@gmail.com
