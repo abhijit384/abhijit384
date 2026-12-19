@@ -28,15 +28,16 @@ Mobile currency-assistance application designed for blind and visually impaired 
 
 **Tech:** Flutter, Next.js, TypeScript, API development, Machine Learning
 
-### [CareCue](https://github.com/abhijit384/CareCue)
-Privacy-first healthcare document intelligence platform that organises medical records, explains clinical information, and prepares patient-centred doctor-visit briefs.
+### [CareBridge](https://github.com/rajanya-dutt/Carebridge.ai)
+AI-powered longitudinal health-story and clinical-continuity platform that turns fragmented medical records into unified, actionable clinical intelligence and emergency-ready profiles. Co-developed with a team; I am a project contributor.
 
-- Client-side masking of identifying information before cloud processing
-- Amazon Bedrock analysis with independent Gemini verification
-- Evidence-linked findings with source quotations
-- AWS serverless architecture using Lambda, API Gateway, S3, and DynamoDB
+- Multi-format medical-document ingestion with PyMuPDF and Gemini Vision OCR
+- Longitudinal patient timeline, biomarker trends, medications, and doctor briefs
+- Multilingual translation and speech synthesis for accessible explanations
+- Patient-level data isolation with local SQLite persistence
+- React frontend with a FastAPI backend and Gemini AI processing
 
-**Tech:** React, TypeScript, Python, AWS, Amazon Bedrock, Gemini AI, FastAPI
+**Tech:** React, Vite, Tailwind CSS, Python, FastAPI, Gemini AI, PyMuPDF, SQLite, gTTS
 
 ### [AI Knowledge Assistant](https://github.com/abhijit384/AI-Knowledge-Assistant)
 Retrieval-Augmented Generation application for answering questions from documents and website content.
